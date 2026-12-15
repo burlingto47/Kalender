@@ -1,5 +1,5 @@
 Sport-Mitmach-Events – Gesamtliste (Entwurf, wird von Patrick überarbeitet)
-Stand 15.12.2026. Die alte Liste ist nicht mehr vorhanden; diese Datei ist der Startpunkt.
+Stand 15.12.2026 (erster Kalender-Check). Die alte Liste ist nicht mehr vorhanden; diese Datei ist der Startpunkt.
 
 Rahmen
 - Region: Bayern, Allgäu, Tirol, Vorarlberg, Salzburg, Südtirol; max. ca. 5 h Fahrt ab Fürstenfeldbruck.
@@ -10,15 +10,23 @@ Rahmen
 === SKI ===
 - Tourenabende Bayern: Garmisch-Classic, Sudelfeld (erst eintragen, wenn Saisonstart bestätigt; Kolbensattel gibt es nicht mehr, Brauneck ohne festen Abend)
 - Tourenabende Tirol: (Liste ergänzen)
-- Gourmet/Wine Skisafari Alta Badia
-- Ski Test Seceda
-- (Testivals/Freeride-Festivals ergänzen)
+- Gourmet/Wine Skisafari Alta Badia (Gourmet Dez., Wine März)
+- Ski Test Seceda (Ski Test Gardenissima, Gröden, Anfang April)
+- FreerideTestivals: Nauders, Hochfügen, Silvretta Montafon, Stubaier Gletscher (bergsteigen.com)
+- Powderfest Silvretta Montafon (Freeride Station St. Gallenkirch, Ende Jan.)
+- Splitboard Festival Achensee (Pertisau, Jan.)
+- Arlberg Freeride Camp, Skischule Warth
+- White Pearl Mountain Days Fieberbrunn (Saisonfinale, März)
+- Kaunertal Season Ending (Mai)
+- Bergwelten Skitouren-Testival Kaprun (Ende Nov.)
+- Tourenabend Sudelfeld: Mittwoch 18-22 Uhr (Saisonstart noch nicht bestätigt)
+- Tourenabend Garmisch-Classic: Di + Do 17-22 Uhr ab ca. Mitte Jan. (noch nicht bestätigt)
 
 === SURFEN ===
-- Surftown München (Hallbergmoos): Events laut surftown.de
+- Surftown München (Hallbergmoos): Events laut surftown.de (Winter: Sunday Surf Brunch; Sommer: Summer Opening, Surf & Sound, Nations Trophy)
 
 === MTB ===
 - Bikepark-Openings, -Festivals, -Closings (Liste ergänzen)
 
 === FILM ===
-- Outdoor-Filmabende/-Festivals München (z. B. E.O.F.T., Ocean Film Tour)
+- Outdoor-Filmabende/-Festivals München: E.O.F.T. (Jan.), Int. Ocean Film Tour (Feb.-Apr.), Banff Mountain Film Festival World Tour (Apr.)
