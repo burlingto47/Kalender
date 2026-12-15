@@ -7,4 +7,325 @@ X-WR-CALNAME:Sport Mitmach-Events
 X-WR-TIMEZONE:Europe/Berlin
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:surftown-sunday-surf-brunch-2026-12-20@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20261220T110000
+DTEND;TZID=Europe/Berlin:20261220T140000
+SUMMARY:Surfen: Sunday Surf Brunch - O2 Surftown MUC Hallbergmoos
+LOCATION:O2 Surftown MUC\, Hallbergmoos
+DESCRIPTION:Winter Special im Restaurant Lookout. Quelle: https://surftown.
+ de/en/evenstonsite
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eoft-muenchen-2027-01-10@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270110T150000
+DTEND;TZID=Europe/Berlin:20270110T213000
+SUMMARY:Film: E.O.F.T. 26/27 - München Alte Kongresshalle
+LOCATION:Alte Kongresshalle\, Am Bavariapark 14\, 80339 München
+DESCRIPTION:European Outdoor Film Tour 26/27\, Vorstellungen 15:00 und 19:0
+ 0 Uhr. Quelle: https://www.in-muenchen.de/events/european-outdoor-film-tou
+ r-2627.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:freeridetestival-nauders-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ski: FreerideTestival - Nauders
+LOCATION:Nauders am Reschenpass\, Tirol
+DESCRIPTION:Freeride-Testival mit Materialtest\, Workshops\, geführten Tou
+ ren. Quelle: https://www.bergsteigen.com/news/neuigkeiten/freeridetestival
+ s-2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:arlberg-freeride-camp-warth-2027-01@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ski: Arlberg Freeride Camp - Warth
+LOCATION:Skischule Warth\, Warth 77\, 6767 Warth
+DESCRIPTION:Freeride Camp der Skischule Warth\, Start 9:00. Quelle: https:/
+ /www.ausflugsziele.jetzt/veranstaltung/arlberg-freeride-camp/ (skischule-w
+ arth.com)
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:splitboard-festival-achensee-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Ski: Splitboard Festival - Pertisau Achensee
+LOCATION:Pertisau am Achensee\, Tirol
+DESCRIPTION:Splitboard Festival Tyrol mit geführten Touren und Tests. Quel
+ le: https://www.achensee.com/en/winter/splitboard-festival-tyrol/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eoft-muenchen-2027-01-24@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270124T150000
+DTEND;TZID=Europe/Berlin:20270124T220000
+SUMMARY:Film: E.O.F.T. 26/27 - München Alte Kongresshalle
+LOCATION:Alte Kongresshalle\, Am Bavariapark 14\, 80339 München
+DESCRIPTION:European Outdoor Film Tour 26/27\, Vorstellungen 15:00 und 19:0
+ 0 Uhr. Quelle: https://www.in-muenchen.de/events/european-outdoor-film-tou
+ r-2627.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:powderfest-silvretta-montafon-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Ski: Powderfest - Silvretta Montafon St. Gallenkirch
+LOCATION:Freeride Station\, St. Gallenkirch\, Vorarlberg
+DESCRIPTION:Freeride-Festival 9-16 Uhr: Workshops\, Clinics\, Test\, gefüh
+ rte Touren. Quelle: https://affiliate.silvretta-montafon.at/template/de/ev
+ ents/powder-festival_e_21927
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:freeridetestival-hochfuegen-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Ski: FreerideTestival - Hochfügen
+LOCATION:Hochfügen\, Zillertal\, Tirol
+DESCRIPTION:Freeride-Testival mit Materialtest\, Workshops\, geführten Tou
+ ren. Quelle: https://www.bergsteigen.com/news/neuigkeiten/freeridetestival
+ s-2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:freeridetestival-silvretta-montafon-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Ski: FreerideTestival - Silvretta Montafon
+LOCATION:Silvretta Montafon\, Vorarlberg
+DESCRIPTION:Freeride-Testival mit Materialtest\, Workshops\, geführten Tou
+ ren. Quelle: https://www.bergsteigen.com/news/neuigkeiten/freeridetestival
+ s-2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-film-tour-muenchen-2027-02-17@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270217T200000
+DTEND;TZID=Europe/Berlin:20270217T223000
+SUMMARY:Film: Int. Ocean Film Tour Vol. 13 - München Rio Filmpalast
+LOCATION:Rio Filmpalast\, Rosenheimer Str. 46\, 81669 München
+DESCRIPTION:Laut Ticketseite ausverkauft. Quelle: https://outdoor-ticket.ne
+ t/en/events/int-ocean-film-tour-volume-13/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-film-tour-muenchen-2027-02-21@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270221T150000
+DTEND;TZID=Europe/Berlin:20270221T213000
+SUMMARY:Film: Int. Ocean Film Tour Vol. 13 - München Alte Kongresshalle
+LOCATION:Alte Kongresshalle\, Am Bavariapark 14\, 80339 München
+DESCRIPTION:Vorstellungen 15:00 und 19:00 Uhr. Quelle: https://outdoor-tick
+ et.net/en/events/int-ocean-film-tour-volume-13/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:arlberg-freeride-camp-warth-2027-03@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Ski: Arlberg Freeride Camp - Warth
+LOCATION:Skischule Warth\, Warth 77\, 6767 Warth
+DESCRIPTION:Freeride Camp der Skischule Warth\, Start 9:00. Quelle: https:/
+ /www.ausflugsziele.jetzt/veranstaltung/arlberg-freeride-camp/ (skischule-w
+ arth.com)
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:freeridetestival-stubaier-gletscher-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ski: FreerideTestival - Stubaier Gletscher
+LOCATION:Stubaier Gletscher\, Neustift im Stubaital\, Tirol
+DESCRIPTION:Freeride-Testival mit Materialtest\, Workshops\, geführten Tou
+ ren. Quelle: https://www.bergsteigen.com/news/neuigkeiten/freeridetestival
+ s-2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-film-tour-muenchen-2027-03-13@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270313T150000
+DTEND;TZID=Europe/Berlin:20270313T213000
+SUMMARY:Film: Int. Ocean Film Tour Vol. 13 - München Alte Kongresshalle
+LOCATION:Alte Kongresshalle\, Am Bavariapark 14\, 80339 München
+DESCRIPTION:Vorstellungen 15:00 und 19:00 Uhr. Quelle: https://outdoor-tick
+ et.net/en/events/int-ocean-film-tour-volume-13/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:white-pearl-mountain-days-fieberbrunn-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270329
+SUMMARY:Ski: White Pearl Mountain Days - Fieberbrunn
+LOCATION:Fieberbrunn\, Tirol
+DESCRIPTION:Zehntägiges Berg- und Freeride-Festival zum Saisonfinale. Quel
+ le: https://www.tirol.at/reisefuehrer/veranstaltungen/top-winterclosings-e
+ vents
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wine-skisafari-alta-badia-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270321T100000
+DTEND;TZID=Europe/Berlin:20270321T153000
+SUMMARY:Ski: Wine Skisafari - Alta Badia
+LOCATION:Alta Badia\, Südtirol
+DESCRIPTION:Wine Skisafari "De dl vin" im Rahmen von Skifahren mit Genuss. 
+ Quelle: https://www.dolomiti.it/de/alta-badia/veranstaltungen/skifahren-mi
+ t-genuss
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ski-test-gardenissima-groeden-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:Ski: Ski Test Gardenissima - Gröden Seceda
+LOCATION:Gröden (Seceda)\, Südtirol
+DESCRIPTION:Kostenloser Skitest der Modelle 2027/28\, jeweils 9-14 Uhr. Que
+ lle: https://www.valgardena.it/de/winterurlaub-dolomiten/events-highlights
+ -groeden/suedtirol-gardenissima/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:banff-muenchen-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270408T193000
+DTEND;TZID=Europe/Berlin:20270408T220000
+SUMMARY:Film: Banff Mountain Film Festival World Tour - München Alte Kongr
+ esshalle
+LOCATION:Alte Kongresshalle\, Am Bavariapark 14\, 80339 München
+DESCRIPTION:Banff Mountain Film Festival World Tour 2027. Quelle: https://w
+ ww.in-muenchen.de/?p=1065460
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-film-tour-muenchen-2027-04-17@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270417T190000
+DTEND;TZID=Europe/Berlin:20270417T213000
+SUMMARY:Film: Int. Ocean Film Tour Vol. 13 - München Alte Kongresshalle
+LOCATION:Alte Kongresshalle\, Am Bavariapark 14\, 80339 München
+DESCRIPTION:Quelle: https://outdoor-ticket.net/en/events/int-ocean-film-tou
+ r-volume-13/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-film-tour-muenchen-2027-04-20@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270420T200000
+DTEND;TZID=Europe/Berlin:20270420T223000
+SUMMARY:Film: Int. Ocean Film Tour Vol. 13 - München Rio Filmpalast
+LOCATION:Rio Filmpalast\, Rosenheimer Str. 46\, 81669 München
+DESCRIPTION:Quelle: https://outdoor-ticket.net/en/events/int-ocean-film-tou
+ r-volume-13/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-film-tour-muenchen-2027-04-29@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Berlin:20270429T200000
+DTEND;TZID=Europe/Berlin:20270429T223000
+SUMMARY:Film: Int. Ocean Film Tour Vol. 13 - München Rio Filmpalast
+LOCATION:Rio Filmpalast\, Rosenheimer Str. 46\, 81669 München
+DESCRIPTION:Quelle: https://outdoor-ticket.net/en/events/int-ocean-film-tou
+ r-volume-13/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kaunertal-season-ending-2027@sport-mitmach-events
+DTSTAMP:20261215T225702Z
+LAST-MODIFIED:20261215T225702Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Ski: Season Ending - Kaunertaler Gletscher
+LOCATION:Kaunertaler Gletscher\, Tirol
+DESCRIPTION:Saisonabschluss am Kaunertaler Gletscher. Quelle: https://www.t
+ irol.at/reisefuehrer/veranstaltungen/top-winterclosings-events
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
