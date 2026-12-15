@@ -7,4 +7,221 @@ X-WR-CALNAME:WSL Championship Tour
 X-WR-TIMEZONE:Europe/Berlin
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:wsl-ct-bells-beach-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260412
+SUMMARY:WSL: Rip Curl Pro Bells Beach - Bells Beach
+LOCATION:Bells Beach\, Victoria\, Australien
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 01.04.–11.04.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://surfingnz
+ .co.nz/?p=19681
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-margaret-river-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260427
+SUMMARY:WSL: Margaret River Pro - Margaret River
+LOCATION:Margaret River\, Western Australia\, Australien
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 16.04.–26.04.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://surfingnz
+ .co.nz/?p=19681
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-gold-coast-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260512
+SUMMARY:WSL: Gold Coast Pro - Gold Coast
+LOCATION:Snapper Rocks\, Queensland\, Australien
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 01.05.–11.05.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://surfingnz
+ .co.nz/?p=19681
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-raglan-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260526
+SUMMARY:WSL: New Zealand Pro - Raglan
+LOCATION:Manu Bay\, Raglan\, Neuseeland
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 15.05.–25.05.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://surfingnz
+ .co.nz/?p=19681
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-el-salvador-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260616
+SUMMARY:WSL: Surf City El Salvador Pro - Punta Roca
+LOCATION:Punta Roca\, El Salvador
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 05.06.–15.06.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://surfingnz
+ .co.nz/?p=19681
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-saquarema-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260628
+SUMMARY:WSL: Rio Pro - Saquarema
+LOCATION:Saquarema\, Rio de Janeiro\, Brasilien
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 19.06.–27.06.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://surfingnz
+ .co.nz/?p=19681
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-teahupoo-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260819
+SUMMARY:WSL: Tahiti Pro - Teahupoo
+LOCATION:Teahupo'o\, Tahiti\, Französisch-Polynesien
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 08.08.–18.08.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://shop-eat-
+ surf-outdoor.com/press-releases/world-surf-league-announces-cloud-9-philip
+ pines-as-new-stop-on-2026-championship-tour/620885/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-cloudbreak-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260905
+SUMMARY:WSL: Fiji Pro - Cloudbreak
+LOCATION:Cloudbreak\, Fidschi
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 25.08.–04.09.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://shop-eat-
+ surf-outdoor.com/press-releases/world-surf-league-announces-cloud-9-philip
+ pines-as-new-stop-on-2026-championship-tour/620885/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-trestles-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260921
+SUMMARY:WSL: Lexus Trestles Pro - Lower Trestles
+LOCATION:Lower Trestles\, San Clemente\, Kalifornien\, USA
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 11.09.–20.09.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://shop-eat-
+ surf-outdoor.com/press-releases/world-surf-league-announces-cloud-9-philip
+ pines-as-new-stop-on-2026-championship-tour/620885/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-peniche-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261026
+SUMMARY:WSL: MEO Rip Curl Pro Portugal - Peniche
+LOCATION:Supertubos\, Peniche\, Portugal
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 16.10.–25.10.2026. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://shop-eat-
+ surf-outdoor.com/press-releases/world-surf-league-announces-cloud-9-philip
+ pines-as-new-stop-on-2026-championship-tour/620885/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-siargao-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261111
+SUMMARY:WSL: Philippines Pro - Siargao
+LOCATION:Cloud 9\, Siargao\, Philippinen
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 31.10.–10.11.2026. N
+ eu im Juli 2026 aufgenommen. Livestream: https://www.worldsurfleague.com/w
+ atch Quelle: https://shop-eat-surf-outdoor.com/press-releases/world-surf-l
+ eague-announces-cloud-9-philippines-as-new-stop-on-2026-championship-tour/
+ 620885/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-abu-dhabi-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261130
+SUMMARY:WSL: Surf Abu Dhabi Pro - Abu Dhabi (abgesagt)
+LOCATION:Surf Abu Dhabi\, Abu Dhabi\, VAE
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 25.11.–29.11.2026. A
+ m 04.09.2026 von der WSL aus dem Kalender gestrichen (Flugbeschränkungen/
+ Lage in der Region). Livestream: https://www.worldsurfleague.com/watch Que
+ lle: https://www.theinertia.com/surf/wsl-cancels-surf-abu-dhabi-pro/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-ct-pipeline-2026@kalender
+DTSTAMP:20261215T220000Z
+LAST-MODIFIED:20261215T220000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261221
+SUMMARY:WSL: Lexus Pipe Masters (Saisonfinale) - Pipeline
+LOCATION:Banzai Pipeline\, North Shore\, Oahu\, Hawaii\, USA
+DESCRIPTION:WSL Championship Tour 2026. Wartefenster 08.12.–20.12.2026. F
+ inale: hier werden die Weltmeister 2026 gekürt. Livestream: https://www.w
+ orldsurfleague.com/watch Quelle: https://shop-eat-surf-outdoor.com/press-r
+ eleases/world-surf-league-announces-cloud-9-philippines-as-new-stop-on-202
+ 6-championship-tour/620885/
+URL:https://www.worldsurfleague.com/watch
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
