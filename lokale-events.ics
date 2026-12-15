@@ -7,4 +7,569 @@ X-WR-CALNAME:Events Region München
 X-WR-TIMEZONE:Europe/Berlin
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:winterworld-in-der-motorworld-20261107@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Winterworld in der Motorworld
+LOCATION:Motorworld\, Freimann\, München
+DESCRIPTION:Winterworld in der Motorworld. Quelle: https://www.muenchen.tra
+ vel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:winterwunderwerk-im-werksviertel-20261112@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 WinterWunderWerk im Werksviertel
+LOCATION:Werksviertel-Mitte\, München
+DESCRIPTION:Weihnachtsmarkt im Werksviertel. Quelle: https://www.muenchen.t
+ ravel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:muenchner-eiszauber-20261113@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270111
+SUMMARY:🎄 Münchner Eiszauber
+LOCATION:Karlsplatz (Stachus)\, München
+DESCRIPTION:Eislaufen mit Hütten. Quelle: https://www.muenchen.travel/arti
+ kel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachts-und-wintermarkt-am-flughafen-20261113@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎄 Weihnachts- und Wintermarkt am Flughafen
+LOCATION:MAC-Forum\, Flughafen München
+DESCRIPTION:Weihnachts- und Wintermarkt im MAC-Forum. Quelle: https://www.m
+ uenchen.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachtsdorf-in-der-residenz-20261116@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261223
+SUMMARY:🎄 Weihnachtsdorf in der Residenz
+LOCATION:Kaiserhof der Residenz\, München
+DESCRIPTION:Weihnachtsdorf im Kaiserhof. Quelle: https://www.muenchen.trave
+ l/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sternenflotte-auf-der-alten-utting-20261117@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Sternenflotte auf der Alten Utting
+LOCATION:Alte Utting\, Schlachthofviertel\, München
+DESCRIPTION:Weihnachtsmarkt auf dem Schiff. Quelle: https://www.muenchen.tr
+ avel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mondscheinexpress-am-bahnwaerter-thiel-20261119@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Mondscheinexpress am Bahnwärter Thiel
+LOCATION:Bahnwärter Thiel\, Schlachthofviertel\, München
+DESCRIPTION:Weihnachtsmarkt am Bahnwärter Thiel. Quelle: https://www.muenc
+ hen.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachtsmarkt-am-chinesischen-turm-20261119@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Weihnachtsmarkt am Chinesischen Turm
+LOCATION:Chinesischer Turm\, Englischer Garten\, München
+DESCRIPTION:Weihnachtsmarkt im Englischen Garten. Quelle: https://www.muenc
+ hen.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:adventsspektakel-und-mittelaltermarkt-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Adventsspektakel und Mittelaltermarkt
+LOCATION:Wittelsbacherplatz\, München
+DESCRIPTION:Mittelalterlicher Weihnachtsmarkt. Quelle: https://www.muenchen
+ .travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:christkindlmarkt-am-sendlinger-tor-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261223
+SUMMARY:🎄 Christkindlmarkt am Sendlinger Tor
+LOCATION:Sendlinger-Tor-Platz\, München
+DESCRIPTION:Christkindlmarkt am Sendlinger Tor. Quelle: https://www.muenche
+ n.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dachauer-christkindlmarkt-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Dachauer Christkindlmarkt
+LOCATION:Rathausplatz\, Dachau
+DESCRIPTION:Christkindlmarkt in der Altstadt. Quelle: https://dachau.de/dac
+ hauer-christkindlmarkt/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:haidhauser-weihnachtsmarkt-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎄 Haidhauser Weihnachtsmarkt
+LOCATION:Weißenburger Platz\, München
+DESCRIPTION:Weihnachtsmarkt in Haidhausen. Quelle: https://www.muenchen.tra
+ vel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:muenchner-christkindlmarkt-kripperlmarkt-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎄 Münchner Christkindlmarkt + Kripperlmarkt
+LOCATION:Marienplatz\, München
+DESCRIPTION:Christkindlmarkt am Marienplatz\, Kripperlmarkt am Rindermarkt.
+  Quelle: https://www.muenchen.travel/artikel/maerkte-feste/weihnachtsmaerk
+ te-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:neuhauser-weihnachtsmarkt-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Neuhauser Weihnachtsmarkt
+LOCATION:Rotkreuzplatz\, München
+DESCRIPTION:Weihnachtsmarkt am Rotkreuzplatz. Quelle: https://www.muenchen.
+ travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:pink-christmas-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Pink Christmas
+LOCATION:Stephansplatz\, München
+DESCRIPTION:Queerer Weihnachtsmarkt. Quelle: https://www.muenchen.travel/ar
+ tikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sendlinger-bergweihnacht-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Sendlinger Bergweihnacht
+LOCATION:Am Harras\, München
+DESCRIPTION:Bergweihnacht am Harras. Quelle: https://www.muenchen.travel/ar
+ tikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:winterzauber-viktualienmarkt-20261120@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270106
+SUMMARY:🎄 Winterzauber Viktualienmarkt
+LOCATION:Viktualienmarkt\, München
+DESCRIPTION:Winterzauber auf dem Viktualienmarkt. Quelle: https://www.muenc
+ hen.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:muenchner-feuerzangenbowle-20261123@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20270107
+SUMMARY:🎄 Münchner Feuerzangenbowle
+LOCATION:Isartor\, München
+DESCRIPTION:Feuerzangenbowle am Isartor. Quelle: https://www.muenchen.trave
+ l/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tollwood-winterfestival-20261124@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Tollwood Winterfestival
+LOCATION:Theresienwiese\, München
+DESCRIPTION:Alternativer Weihnachtsmarkt mit Kultur. Quelle: https://www.mu
+ enchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwo
+ od-winterfestival-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:schwabinger-weihnachtsmarkt-20261125@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎄 Schwabinger Weihnachtsmarkt
+LOCATION:Münchner Freiheit\, München
+DESCRIPTION:Kunsthandwerk-Weihnachtsmarkt. Quelle: https://www.muenchen.tra
+ vel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:maerchenbazar-20261126@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261229
+SUMMARY:🎄 Märchenbazar
+LOCATION:Olympiapark Süd\, München
+DESCRIPTION:Weihnachtsmarkt mit Varieté. Quelle: https://www.muenchen.trav
+ el/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:germeringer-christkindlmarkt-20261127@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Germeringer Christkindlmarkt
+LOCATION:Vor der Stadthalle\, Germering
+DESCRIPTION:Christkindlmarkt vor der Stadthalle. Quelle: https://mvv-muench
+ en.de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:landsberger-christkindlmarkt-20261127@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Landsberger Christkindlmarkt
+LOCATION:Hauptplatz\, Landsberg am Lech
+DESCRIPTION:Christkindlmarkt in der Altstadt. Quelle: https://mvv-muenchen.
+ de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:toelzer-christkindlmarkt-20261127@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎄 Tölzer Christkindlmarkt
+LOCATION:Marktstraße\, Bad Tölz
+DESCRIPTION:Christkindlmarkt in der Marktstraße. Quelle: https://mvv-muenc
+ hen.de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:pasinger-christkindlmarkt-20261128@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Pasinger Christkindlmarkt
+LOCATION:Pasinger Marienplatz\, München
+DESCRIPTION:Christkindlmarkt in Pasing. Quelle: https://www.muenchen.travel
+ /artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachtszauber-schongau-20261203@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261223
+SUMMARY:🎄 Weihnachtszauber Schongau
+LOCATION:Marienplatz\, Schongau
+DESCRIPTION:Weihnachtszauber auf dem Marienplatz. Quelle: https://mvv-muenc
+ hen.de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:brucker-christkindlmarkt-20261218@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Brucker Christkindlmarkt (4. Adventswochenende)
+LOCATION:Viehmarktplatz\, Fürstenfeldbruck
+DESCRIPTION:An den Adventswochenenden Fr–So. Quelle: https://mvv-muenchen
+ .de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:olchinger-christkindlmarkt-20261218@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Olchinger Christkindlmarkt (4. Adventswochenende)
+LOCATION:Nöscherplatz\, Olching
+DESCRIPTION:An den Adventswochenenden Fr–So. Quelle: https://mvv-muenchen
+ .de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:adventsmaerkte-am-tegernsee-20261219@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎄 Adventsmärkte am Tegernsee (4. Adventswochenende)
+LOCATION:Tegernsee\, Rottach-Egern\, Bad Wiessee
+DESCRIPTION:Seeadvent Bad Wiessee\, Rottacher Advent\, Schlossmarkt Tegerns
+ ee\; Adventswochenenden Sa/So 14–19 Uhr. Quelle: https://tegernsee.com/e
+ n/christmasmarket
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:brucker-christkindlmarkt-20261223@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Brucker Christkindlmarkt
+LOCATION:Viehmarktplatz\, Fürstenfeldbruck
+DESCRIPTION:Zusätzlicher Markttag am 23.12. Quelle: https://mvv-muenchen.d
+ e/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tollwood-silvesterparty-20261231@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🎪 Tollwood Silvesterparty
+LOCATION:Theresienwiese\, München
+DESCRIPTION:Silvesterparty auf dem Tollwood\, Beginn 19 Uhr. Quelle: https:
+ //www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmark
+ t/tollwood-winterfestival-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:maidult-20270424@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270503
+SUMMARY:🎪 Maidult (Auer Dult)
+LOCATION:Mariahilfplatz\, München
+DESCRIPTION:Frühjahrs-Dult: Markt und Volksfest. Quelle: https://www.muenc
+ hen.de/veranstaltungen/freizeit/feste-festivals/auer-dult-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtgruendungsfest-muenchen-20270612@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:🎪 Stadtgründungsfest München
+LOCATION:Innenstadt (Marienplatz bis Odeonsplatz)\, München
+DESCRIPTION:869. Münchner Stadtgeburtstag. Quelle: https://www.muenchen.de
+ /veranstaltungen/event/8060.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tollwood-sommerfestival-20270618@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270719
+SUMMARY:🎪 Tollwood Sommerfestival
+LOCATION:Olympiapark Süd\, München
+DESCRIPTION:Kulturfestival mit Konzerten und Markt. Quelle: https://www.mue
+ nchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwoo
+ d-winterfestival-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:johannifeuer-karwendel-20270623@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:🔥 Johannifeuer Karwendel
+LOCATION:Mittenwald\, Krün\, Wallgau
+DESCRIPTION:Fester Brauchtumstermin am Vorabend von Johanni\, ab ca. 21 Uhr
+ . Quelle: https://www.alpenwelt-karwendel.de
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:johannifeuer-am-waxenstein-20270623@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:🔥 Johannifeuer am Waxenstein
+LOCATION:Grainau
+DESCRIPTION:Fester Brauchtumstermin am Vorabend von Johanni. Quelle: https:
+ //www.zugspitzland.de
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jakobidult-20270724@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270802
+SUMMARY:🎪 Jakobidult (Auer Dult)
+LOCATION:Mariahilfplatz\, München
+DESCRIPTION:Sommer-Dult: Markt und Volksfest. Quelle: https://www.muenchen.
+ de/veranstaltungen/freizeit/feste-festivals/auer-dult-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:oktoberfest-20270918@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20271004
+SUMMARY:🍺 Oktoberfest
+LOCATION:Theresienwiese\, München
+DESCRIPTION:192. Oktoberfest. Quelle: https://www.muenchen.de/veranstaltung
+ en/oktoberfest.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kirchweihdult-20271016@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271025
+SUMMARY:🎪 Kirchweihdult (Auer Dult)
+LOCATION:Mariahilfplatz\, München
+DESCRIPTION:Herbst-Dult: Markt und Volksfest. Quelle: https://www.muenchen.
+ de/veranstaltungen/freizeit/feste-festivals/auer-dult-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:leonhardifahrt-bad-toelz-20271106@lokale-events
+DTSTAMP:20261215T225723Z
+LAST-MODIFIED:20261215T225723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:🎪 Leonhardifahrt Bad Tölz
+LOCATION:Kalvarienberg\, Bad Tölz
+DESCRIPTION:Traditionelle Wallfahrt mit Pferdewagen\, jedes Jahr am 6.11. Q
+ uelle: https://www.bad-toelz.de
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
