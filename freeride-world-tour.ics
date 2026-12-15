@@ -7,4 +7,109 @@ X-WR-CALNAME:Freeride World Tour
 X-WR-TIMEZONE:Europe/Berlin
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fwt-baqueira-beret-2027@kalender
+DTSTAMP:20261215T225457Z
+LAST-MODIFIED:20261215T225457Z
+SEQUENCE:0
+SUMMARY:FWT: Baqueira Beret
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270122
+LOCATION:Tuc de Bacivèr\, Baqueira Beret\, Spanien
+DESCRIPTION:Baqueira Beret Pro by Occident. Geplante Wettkampftage 16.-17.1
+ .\, Wetterfenster 16.-21.1.2027. Wettkampftag wird kurzfristig festgelegt.
+  Livestream: https://www.freerideworldtour.com - Quelle: https://www.freer
+ ideworldtour.com/events/2027-baqueira-beret-pro-by-occident/
+URL:https://www.freerideworldtour.com/events/2027-baqueira-beret-pro-by-occ
+ ident/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fwt-val-thorens-2027@kalender
+DTSTAMP:20261215T225457Z
+LAST-MODIFIED:20261215T225457Z
+SEQUENCE:0
+SUMMARY:FWT: Val Thorens
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270131
+LOCATION:Cime Caron\, Val Thorens\, Frankreich
+DESCRIPTION:Val Thorens Pro. Geplante Wettkampftage 25.-26.1.\, Wetterfenst
+ er 25.-30.1.2027. Wettkampftag wird kurzfristig festgelegt. Livestream: ht
+ tps://www.freerideworldtour.com - Quelle: https://www.freerideworldtour.co
+ m/events/2027-val-thorens-pro/
+URL:https://www.freerideworldtour.com/events/2027-val-thorens-pro/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fwt-georgia-2027@kalender
+DTSTAMP:20261215T225457Z
+LAST-MODIFIED:20261215T225457Z
+SEQUENCE:0
+SUMMARY:FWT: Georgien (Tetnuldi)
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270227
+LOCATION:Kakhiani Face\, Tetnuldi\, Georgien
+DESCRIPTION:Georgia Pro. Geplante Wettkampftage 20.-21.2.\, Wetterfenster 2
+ 0.-26.2.2027. Wettkampftag wird kurzfristig festgelegt. Livestream: https:
+ //www.freerideworldtour.com - Quelle: https://www.freerideworldtour.com/ev
+ ents/2027-georgia-pro/
+URL:https://www.freerideworldtour.com/events/2027-georgia-pro/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fwt-fieberbrunn-2027@kalender
+DTSTAMP:20261215T225457Z
+LAST-MODIFIED:20261215T225457Z
+SEQUENCE:0
+SUMMARY:FWT: Fieberbrunn
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270310
+LOCATION:Wildseeloder\, Fieberbrunn\, Österreich
+DESCRIPTION:Fieberbrunn Pro (The Cut). Wettkampffenster 3.-9.3.2027\, Event
+  Village 4.-7.3. Wettkampftag wird kurzfristig festgelegt. Livestream: htt
+ ps://www.freerideworldtour.com - Quelle: https://www.freerideworldtour.com
+ /events/2027-fieberbrunn-pro/
+URL:https://www.freerideworldtour.com/events/2027-fieberbrunn-pro/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fwt-snowbird-2027@kalender
+DTSTAMP:20261215T225457Z
+LAST-MODIFIED:20261215T225457Z
+SEQUENCE:0
+SUMMARY:FWT: Snowbird
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270323
+LOCATION:Mount Baldy North Face\, Snowbird\, Utah\, USA
+DESCRIPTION:YETI Snowbird Pro by Stifel (Finals). Geplante Wettkampftage 16
+ .-17.3.\, Wetterfenster 16.-22.3.2027. Wettkampftag wird kurzfristig festg
+ elegt. Livestream: https://www.freerideworldtour.com - Quelle: https://www
+ .freerideworldtour.com/events/2027-yeti-snowbird-pro-by-stifel/
+URL:https://www.freerideworldtour.com/events/2027-yeti-snowbird-pro-by-stif
+ el/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fwt-verbier-2027@kalender
+DTSTAMP:20261215T225457Z
+LAST-MODIFIED:20261215T225457Z
+SEQUENCE:0
+SUMMARY:FWT: Verbier
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270405
+LOCATION:Bec des Rosses\, Verbier\, Schweiz
+DESCRIPTION:YETI Xtreme Verbier by Honda (Finale). Geplante Wettkampftage 2
+ 7.-28.3.\, Wetterfenster 27.3.-4.4.2027. Wettkampftag wird kurzfristig fes
+ tgelegt. Livestream: https://www.freerideworldtour.com - Quelle: https://w
+ ww.freerideworldtour.com/events/2027-yeti-xtreme-verbier-by-honda/
+URL:https://www.freerideworldtour.com/events/2027-yeti-xtreme-verbier-by-ho
+ nda/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
