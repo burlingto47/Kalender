@@ -7,4 +7,160 @@ X-WR-CALNAME:UCI Downhill World Cup
 X-WR-TIMEZONE:Europe/Berlin
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:uci-dh-loudenvielle-peyragudes-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:DH: Loudenvielle-Peyragudes
+LOCATION:Loudenvielle-Peyragudes\, Frankreich
+DESCRIPTION:Runde 1 UCI Downhill World Cup 2027 (nur DH).\nFinalzeiten Dame
+ n/Herren: noch nicht bekannt.\nLivestream: für 2027 noch nicht bekanntgeg
+ eben.\nQuelle: https://www.ucimtbworldseries.com/news/whoop-uci-mountain-b
+ ike-world-series-confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-leogang-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:DH: Leogang
+LOCATION:Saalfelden Leogang\, Salzburgerland\, Österreich
+DESCRIPTION:UCI Downhill World Cup 2027.\nFinalzeiten Damen/Herren: noch ni
+ cht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuelle: ht
+ tps://www.ucimtbworldseries.com/news/whoop-uci-mountain-bike-world-series-
+ confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-les-gets-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:DH: Les Gets
+LOCATION:Les Gets\, Haute-Savoie\, Frankreich
+DESCRIPTION:UCI Downhill World Cup 2027.\nFinalzeiten Damen/Herren: noch ni
+ cht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuelle: ht
+ tps://www.ucimtbworldseries.com/news/whoop-uci-mountain-bike-world-series-
+ confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-la-thuile-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:DH: La Thuile
+LOCATION:La Thuile\, Aostatal\, Italien
+DESCRIPTION:UCI Downhill World Cup 2027.\nFinalzeiten Damen/Herren: noch ni
+ cht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuelle: ht
+ tps://www.ucimtbworldseries.com/news/whoop-uci-mountain-bike-world-series-
+ confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-pal-arinsal-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:DH: Pal Arinsal
+LOCATION:Pal Arinsal\, Andorra
+DESCRIPTION:UCI Downhill World Cup 2027.\nFinalzeiten Damen/Herren: noch ni
+ cht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuelle: ht
+ tps://www.ucimtbworldseries.com/news/whoop-uci-mountain-bike-world-series-
+ confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-lenzerheide-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:DH: Lenzerheide
+LOCATION:Bike Kingdom Lenzerheide\, Schweiz
+DESCRIPTION:UCI Downhill World Cup 2027.\nFinalzeiten Damen/Herren: noch ni
+ cht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuelle: ht
+ tps://www.ucimtbworldseries.com/news/whoop-uci-mountain-bike-world-series-
+ confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-wm-les-gets-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270829
+SUMMARY:DH: Weltmeisterschaft - Les Gets
+LOCATION:Les Gets\, Haute-Savoie\, Frankreich
+DESCRIPTION:UCI Downhill-Weltmeisterschaft im Rahmen der UCI Cycling World 
+ Championships 2027 (24.8.-5.9.). DH-Finals am 27. und 28.8.\; Zuordnung Da
+ men/Herren und Uhrzeiten noch nicht bekannt.\nFinalzeiten Damen/Herren: no
+ ch nicht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuell
+ e: https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci
+ -cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p
+ 3bdx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-val-di-sole-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:DH: Val di Sole
+LOCATION:Val di Sole\, Trentino\, Italien
+DESCRIPTION:UCI Downhill World Cup 2027.\nFinalzeiten Damen/Herren: noch ni
+ cht bekannt.\nLivestream: für 2027 noch nicht bekanntgegeben.\nQuelle: ht
+ tps://www.ucimtbworldseries.com/news/whoop-uci-mountain-bike-world-series-
+ confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uci-dh-whistler-2027@kalender
+DTSTAMP:20261215T120000Z
+CREATED:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:DH: Whistler
+LOCATION:Whistler Mountain Bike Park\, British Columbia\, Kanada
+DESCRIPTION:Finale UCI Downhill World Cup 2027 (nur DH).\nFinalzeiten Damen
+ /Herren: noch nicht bekannt.\nLivestream: für 2027 noch nicht bekanntgege
+ ben.\nQuelle: https://www.ucimtbworldseries.com/news/whoop-uci-mountain-bi
+ ke-world-series-confirms-2027-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
