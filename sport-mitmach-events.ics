@@ -169,6 +169,21 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:austria-ski-touring-festival-lienz-2027@sport-mitmach-events
+DTSTAMP:20261220T220400Z
+LAST-MODIFIED:20261220T220400Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Ski: Austria Ski Touring Festival - Lienz
+LOCATION:Lienz\, Osttirol
+DESCRIPTION:Skitouren-Festival mit geführten Touren (Berg- und Skiführer)
+ \, Vorträgen und Abendprogramm (Abende kostenlos). Quelle: https://www.os
+ ttirol.com/en/austria-ski-touring-festival/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:arlberg-freeride-camp-warth-2027-03@sport-mitmach-events
 DTSTAMP:20261215T225702Z
 LAST-MODIFIED:20261215T225702Z
@@ -195,6 +210,22 @@ LOCATION:Stubaier Gletscher\, Neustift im Stubaital\, Tirol
 DESCRIPTION:Freeride-Testival mit Materialtest\, Workshops\, geführten Tou
  ren. Quelle: https://www.bergsteigen.com/news/neuigkeiten/freeridetestival
  s-2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:alpin-tiefschneetage-fieberbrunn-2027@sport-mitmach-events
+DTSTAMP:20261220T220400Z
+LAST-MODIFIED:20261220T220400Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ski: ALPIN Tiefschneetage - Fieberbrunn
+LOCATION:Fieberbrunn\, Tirol
+DESCRIPTION:Freeride- und Skitouren-Event mit geführten Touren\, Techniktr
+ aining\, Test-Area und Sicherheits-Workshops\; Starterpaket inkl. 2-Tages-
+ Skipass online buchbar. Quelle: https://www.kitzbueheler-alpen.com/de/pill
+ erseetal/winter/alpin-tiefschneetage.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
