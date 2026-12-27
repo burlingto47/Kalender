@@ -1,5 +1,5 @@
 Sport-Mitmach-Events – Gesamtliste (Entwurf, wird von Patrick überarbeitet)
-Stand 15.12.2026 (erster Kalender-Check), ergänzt 20.12.2026. Die alte Liste ist nicht mehr vorhanden; diese Datei ist der Startpunkt.
+Stand 15.12.2026 (erster Kalender-Check), ergänzt 20.12.2026 und 27.12.2026. Die alte Liste ist nicht mehr vorhanden; diese Datei ist der Startpunkt.
 
 Rahmen
 - Region: Bayern, Allgäu, Tirol, Vorarlberg, Salzburg, Südtirol; max. ca. 5 h Fahrt ab Fürstenfeldbruck.
@@ -9,7 +9,11 @@ Rahmen
 
 === SKI ===
 - Tourenabende Bayern: Garmisch-Classic, Sudelfeld (erst eintragen, wenn Saisonstart bestätigt; Kolbensattel gibt es nicht mehr, Brauneck ohne festen Abend)
-- Tourenabende Tirol: (Liste ergänzen)
+- Tourenabende Allgäu: Söllereck Do (7.1.-25.2.2027)
+- Tourenabende Tirol, eingetragen: Muttereralm Mi, Christlum Achenkirch Mi+Sa, Kellerjoch Do, Rosshütte Seefeld Fr, Hahnenkamm Höfen/Reutte Di, Schatzberg Mi und Markbachjoch Do (Wildschönau), Glungezer Di+Do, Reither Kogel Di, Hartkaiser Ellmau Do
+- Tourenabende Vorarlberg, eingetragen: Bürserberg Di, Palüd Mi (Brandnertal)
+- Tourenabende Südtirol, eingetragen: Reinswald Do
+- Tourenabende offen (Start vom Skigebiet nicht konkret bestätigt): Axamer Lizum Mi, Patscherkofel Do, Serles Mieders Di (bis 23.2.2027), Rangger Köpfl Di, Bergeralm Mi/Fr/Sa, Markbachjoch Sa, Hochfügen Fr, Hochschwarzeck Mo (Betrieb eingestellt), Jenner Fr, Kampenwand Do, Leogang Steinberg Di+Fr, Großeck Mi, Speiereck Fr, Haideralm Di (bis 23.3.2027), Pfelders Mi, Jochtal Di, Gitschberg Do
 - Gourmet/Wine Skisafari Alta Badia (Gourmet Dez., Wine März)
 - Ski Test Seceda (Ski Test Gardenissima, Gröden, Anfang April)
 - FreerideTestivals: Nauders, Hochfügen, Silvretta Montafon, Stubaier Gletscher (bergsteigen.com)
@@ -18,7 +22,11 @@ Rahmen
 - Arlberg Freeride Camp, Skischule Warth
 - White Pearl Mountain Days Fieberbrunn (Saisonfinale, März)
 - Kaunertal Season Ending (Mai)
-- Bergwelten Skitouren-Testival Kaprun (Ende Nov.)
+- Kaunertal Testival & Freeride Days (Ende Jan.; 2027: 30.-31.1.)
+- Climb the Mountain Splitboard-Testival, Silvretta-Bielerhöhe (Ende Jan.; 2027: 29.-31.1.)
+- Lechtaler Skitourentage (Jan.; 2027: 20.-24.1., ausgebucht)
+- Arc'teryx Freeride Academy St. Anton (Anfang Feb.; 2027: 4.-7.2.)
+- Bergwelten Skitouren-Testival Kaprun (Ende Nov.; 2027: 26.-28.11.)
 - Austria Ski Touring Festival Lienz, Osttirol (Anfang März; 2027: 4.-7.3.)
 - ALPIN Tiefschneetage Fieberbrunn (Freeride/Skitouren mit Führern, Mitte März; 2027: 13.-14.3.)
 - Tourenabend Sudelfeld: Mittwoch 18-22 Uhr (Saisonstart noch nicht bestätigt)
@@ -28,7 +36,13 @@ Rahmen
 - Surftown München (Hallbergmoos): Events laut surftown.de (Winter: Sunday Surf Brunch; Sommer: Summer Opening, Surf & Sound, Nations Trophy)
 
 === MTB ===
-- Bikepark-Openings, -Festivals, -Closings (Liste ergänzen)
+- Green Days Nauders/Reschenpass (Opening, Ende Mai; 2027: 27.-30.5.)
+- Gipfeltreffen Mountainbike Opening Saalbach (Anfang Juni; 2027: 4.-6.6.)
+- BRS Festival Sölden (2027: 17.-20.6.)
+- GlemmRide Bike Festival Saalbach (Juli; 2027: 8.-11.7.)
+- bike Festival Saalfelden Leogang (Herbst; 2027: 1.-3.10.)
+- Bike Opening Zugspitz Arena, Lermoos (2027 vorgemerkt 4.-6.6., noch nicht bestätigt)
+- Weitere Bikepark-Openings, -Festivals, -Closings (Liste ergänzen)
 
 === FILM ===
-- Outdoor-Filmabende/-Festivals München: E.O.F.T. (Jan.), Int. Ocean Film Tour (Feb.-Apr.), Banff Mountain Film Festival World Tour (Apr.)
+- Outdoor-Filmabende/-Festivals München: E.O.F.T. (Jan.), Int. Ocean Film Tour (Feb.-Apr.), Banff Mountain Film Festival World Tour (Jan.-Apr.)
