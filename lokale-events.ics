@@ -36,6 +36,20 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:weihnachtsmarkt-alpenwahn-20261112@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20270102
+SUMMARY:🎄 Weihnachtsmarkt Alpenwahn
+LOCATION:Der Pschorr\, Viktualienmarkt\, München
+DESCRIPTION:Weihnachtsmarkt am Pschorr. Quelle: https://www.muenchen.de/ver
+ anstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:muenchner-eiszauber-20261113@lokale-events
 DTSTAMP:20261215T225723Z
 LAST-MODIFIED:20261215T225723Z
@@ -247,6 +261,34 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-wonderland-20261120@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270107
+SUMMARY:🎄 Winter Wonderland
+LOCATION:Pineapple Park\, München
+DESCRIPTION:Wintermarkt im Pineapple Park. Quelle: https://www.muenchen.de/
+ veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-im-park-garmisch-20261120@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270106
+SUMMARY:🎄 Winter im Park mit Christkindlmarkt
+LOCATION:Michael-Ende-Kurpark\, Garmisch-Partenkirchen
+DESCRIPTION:Christkindlmarkt\, Eisbahn und Abendprogramm. Quelle: https://w
+ ww.gapa-tourismus.de/events
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:muenchner-feuerzangenbowle-20261123@lokale-events
 DTSTAMP:20261215T225723Z
 LAST-MODIFIED:20261215T225723Z
@@ -272,6 +314,21 @@ LOCATION:Theresienwiese\, München
 DESCRIPTION:Alternativer Weihnachtsmarkt mit Kultur. Quelle: https://www.mu
  enchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwo
  od-winterfestival-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:adventszauber-undosa-20261124@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270107
+SUMMARY:🎄 Adventszauber im UNDOSA
+LOCATION:H'ugo's Beachclub\, Seepromenade 1\, Starnberg
+DESCRIPTION:14–19 Uhr\, montags sowie am 24.12.\, 25.12. und 1.1. geschlo
+ ssen. Quelle: https://www.starnbergammersee.de/detail/id=6b03e935e77268889
+ 2ac1b25
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -342,6 +399,20 @@ SUMMARY:🎄 Tölzer Christkindlmarkt
 LOCATION:Marktstraße\, Bad Tölz
 DESCRIPTION:Christkindlmarkt in der Marktstraße. Quelle: https://mvv-muenc
  hen.de/christkindlmarkttour
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:winterzauber-gans-am-wasser-20261127@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270102
+SUMMARY:🎄 Winterzauber Gans am Wasser
+LOCATION:Gans am Wasser\, Westpark\, München
+DESCRIPTION:Wintermarkt am Mollsee. Quelle: https://www.muenchen.de/veranst
+ altungen/weihnachtsmaerkte-christkindlmaerkte-2026
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -431,6 +502,20 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:winterdorf-unterm-maibaum-20261225@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270107
+SUMMARY:🎄 Winterdorf unterm Maibaum
+LOCATION:Luise-Kiesselbach-Platz\, München
+DESCRIPTION:Folgt auf den Christkindlmarkt (20.11.–23.12.). Quelle: https
+ ://christkindlmarkt-maibaum.de/programm/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:tollwood-silvesterparty-20261231@lokale-events
 DTSTAMP:20261215T225723Z
 LAST-MODIFIED:20261215T225723Z
@@ -442,6 +527,34 @@ LOCATION:Theresienwiese\, München
 DESCRIPTION:Silvesterparty auf dem Tollwood\, Beginn 19 Uhr. Quelle: https:
  //www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmark
  t/tollwood-winterfestival-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:puchheimer-volksfest-20270409@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270419
+SUMMARY:🍺 Puchheimer Volksfest „Auftakt“
+LOCATION:Volksfestplatz\, Puchheim
+DESCRIPTION:Volksfest der Stadt Puchheim. Quelle: https://auftakt-puchheim.
+ de/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:brucker-volksfest-20270423@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270503
+SUMMARY:🍺 Brucker Volksfest
+LOCATION:Volksfestplatz\, Fürstenfeldbruck
+DESCRIPTION:Volksfest der Stadt Fürstenfeldbruck. Quelle: https://www.fuer
+ stenfeldbruck.de/ffb/web.nsf/id/pa_veranstaltungen_2027.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -460,6 +573,106 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:truderinger-festwoche-20270430@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270510
+SUMMARY:🍺 Truderinger Festwoche
+LOCATION:Truderinger Festwiese\, Wasserburger Landstraße\, München
+DESCRIPTION:54. Truderinger Festwoche. Quelle: https://www.truderingerbuamf
+ estring.de/veranstaltungen/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weilheimer-volksfest-20270506@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270518
+SUMMARY:🍺 Weilheimer Volksfest
+LOCATION:Festplatz\, Weilheim i.OB
+DESCRIPTION:Jedes Jahr von Christi Himmelfahrt bis Pfingstmontag. Quelle: h
+ ttps://weilheim-tourismus.de/aktivitaeten/volksfestzeit-in-weilheim/ und h
+ ttps://museumszelt-oide-wiesn.de/weilheimer-volksfest/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:musikalisches-weinfest-westpark-20270513@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270518
+SUMMARY:🍷 Musikalisches Weinfest
+LOCATION:Seebühne im Westpark\, München
+DESCRIPTION:Do/Fr 17–23 Uhr\, Sa–Mo 14–23 Uhr. Quelle: https://musika
+ lisches-weinfest.de/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:olchinger-volksfest-20270521@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270531
+SUMMARY:🍺 Olchinger Volksfest
+LOCATION:Volksfestplatz\, Olching
+DESCRIPTION:75. Olchinger Volksfest. Quelle: https://www.olching.de/politik
+ -and-service/stadtportrait/feste-braeuche/volksfest
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:menzinga-winzerfest-20270526@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270530
+SUMMARY:🍷 Menzinga Winzerfest
+LOCATION:Zehentstadel Obermenzing\, München
+DESCRIPTION:Winzerfest des Menzinger Weinladens. Quelle: https://menzinger-
+ weinladen.de/pages/winzerfest-programm
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weinfest-werksviertel-20270603@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270613
+SUMMARY:🍷 Weinfest Werksviertel (Vino Minga)
+LOCATION:Knödelplatz\, Werksviertel-Mitte\, München
+DESCRIPTION:Eintritt frei\, außer Fr/Sa ab 18 Uhr (5 €). Quelle: https:/
+ /www.vino-minga.de/weinfest-werksviertel
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:herz-jesu-feuer-tannheimer-tal-20270605@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:🔥 Herz-Jesu-Feuer Tannheimer Tal
+LOCATION:Tannheimer Tal\, Tirol
+DESCRIPTION:5.6. Nesselwängle und Grän-Haldensee\, 6.6. Tannheim\, Zöble
+ n\, Schattwald und Jungholz. Quelle: https://www.tannheimertal.com/en/live
+ /events/herz-jesu-fire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:stadtgruendungsfest-muenchen-20270612@lokale-events
 DTSTAMP:20261215T225723Z
 LAST-MODIFIED:20261215T225723Z
@@ -470,6 +683,20 @@ SUMMARY:🎪 Stadtgründungsfest München
 LOCATION:Innenstadt (Marienplatz bis Odeonsplatz)\, München
 DESCRIPTION:869. Münchner Stadtgeburtstag. Quelle: https://www.muenchen.de
  /veranstaltungen/event/8060.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weinfest-am-see-tutzing-20270612@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:🍷 Weinfest am See
+LOCATION:Tutzing\, Starnberger See
+DESCRIPTION:Ab 14 Uhr. Quelle: https://www.vv-tutzing.de/index.php/weinfest
+ -am-see
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -485,6 +712,77 @@ LOCATION:Olympiapark Süd\, München
 DESCRIPTION:Kulturfestival mit Konzerten und Markt. Quelle: https://www.mue
  nchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwoo
  d-winterfestival-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bergfeuer-tiroler-zugspitz-arena-20270619@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🔥 Bergfeuer Tiroler Zugspitz Arena
+LOCATION:Ehrwald und Umgebung\, Tirol
+DESCRIPTION:Ab ca. 22 Uhr. Ersatztermin bei schlechtem Wetter: 26.6.2027. Q
+ uelle: https://zugspitzarena.com/en/News-Events/Mountain-Fires-Summer-Sols
+ tice-Fires
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sonnwendfeier-kampenwand-20270619@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🔥 Sonnwendfeier Kampenwand
+LOCATION:Kampenwand\, Aschau im Chiemgau
+DESCRIPTION:Ab 18 Uhr. Ersatztermin laut Veranstalter: 25.6. Quelle: https:
+ //www.kampenwand.de/veranstaltungen/sonnwendfeier
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sonnwendfeuer-wilder-kaiser-20270619@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🔥 Sonnwendfeuer Wilder Kaiser
+LOCATION:Ellmau\, Tirol
+DESCRIPTION:Bergfeuer am Wilden Kaiser\, ab 20 Uhr. Quelle: https://www.wil
+ derkaiser.info/en/ellmau/events/solstice-fires-in-the-mountains.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sonnwendfeuer-st-johann-in-tirol-20270619@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🔥 Sonnwendfeuer St. Johann in Tirol
+LOCATION:Harschbichl\, St. Johann in Tirol
+DESCRIPTION:„Berge in Flammen“. Quelle: https://www.kitzbueheler-alpen.
+ com/de/stjo/berge-in-flammen.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sonnwendfeier-markbachjoch-20270619@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🔥 Sonnwendfeier Markbachjoch
+LOCATION:Markbachjoch\, Niederau\, Wildschönau\, Tirol
+DESCRIPTION:Sonnwendfeier am Berg. Quelle: https://www.wildschoenau.com/en/
+ info-service/events/Summer-Solstice_ed_15663184
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -517,6 +815,76 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:giesinger-weinfest-20270624@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270705
+SUMMARY:🍷 Giesinger Weinfest (Vino Minga)
+LOCATION:Candidplatz 9\, München
+DESCRIPTION:Eintritt frei. Quelle: https://www.vino-minga.de/giesinger-wein
+ fest
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kaufbeurer-taenzelfest-20270708@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270720
+SUMMARY:🎪 Kaufbeurer Tänzelfest
+LOCATION:Kaufbeuren
+DESCRIPTION:Historisches Kinderfest. Quelle: https://www.kaufbeuren-tourism
+ us.de/jahreshighlights/veranstaltung/taenzelfest
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:seefest-rottach-egern-20270713@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:🌊 Seefest Rottach-Egern
+LOCATION:Rottach-Egern\, Tegernsee
+DESCRIPTION:Ab 16 Uhr. Quelle: https://www.tegernsee.com/veranstaltungen-1/
+ hoehepunkte/seefeste
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:brucker-altstadtfest-20270723@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:🎪 Brucker Altstadtfest
+LOCATION:Innenstadt\, Fürstenfeldbruck
+DESCRIPTION:Stadtfest in der Innenstadt. Quelle: https://www.fuerstenfeldbr
+ uck.de/ffb/web.nsf/id/pa_veranstaltungen_2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:seefest-schliersee-20270723@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:🌊 Seefest Schliersee
+LOCATION:Seefestwiese\, Perfallstraße 4\, Schliersee
+DESCRIPTION:Samstag Feuerwerk ca. 22 Uhr (wetterabhängig). Quelle: https:/
+ /www.tegernsee-schliersee.de/die-seefeste
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jakobidult-20270724@lokale-events
 DTSTAMP:20261215T225723Z
 LAST-MODIFIED:20261215T225723Z
@@ -527,6 +895,48 @@ SUMMARY:🎪 Jakobidult (Auer Dult)
 LOCATION:Mariahilfplatz\, München
 DESCRIPTION:Sommer-Dult: Markt und Volksfest. Quelle: https://www.muenchen.
  de/veranstaltungen/freizeit/feste-festivals/auer-dult-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:garmischer-festwoche-20270724@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270802
+SUMMARY:🍺 Garmischer Festwoche
+LOCATION:Garmisch-Partenkirchen
+DESCRIPTION:Festwoche des Volkstrachtenvereins Garmisch. Quelle: https://ww
+ w.vtv-garmisch.de/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:memminger-fischertag-20270724@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:🎪 Memminger Fischertag
+LOCATION:Altstadt\, Memmingen
+DESCRIPTION:Ausfischen des Stadtbachs ab 8 Uhr\, Fischertagsvorabend am 23.
+ 7. Quelle: https://www.tourismus-memmingen.de/en/mm-stories-das-memmingen-
+ magazin/highlights-memmingen-2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fraenkisches-weinfest-20270729@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270816
+SUMMARY:🍷 Fränkisches Weinfest
+LOCATION:Alter Hof\, München
+DESCRIPTION:Weinfest im Alten Hof. Quelle: https://weinfest-muenchen.de/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -542,6 +952,48 @@ LOCATION:Ludwig-Thoma-Wiese\, Dachau
 DESCRIPTION:Volksfest Sa 7.8. bis Mo 16.8.2027. Quelle: Amtsblatt Stadt Dac
  hau Nr. 46 vom 27.8.2026\, https://www.dachau.de/wp-content/uploads/2026/0
  8/Amtsblatt-Nr-46-vom-27082026.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:allgaeuer-festwoche-20270807@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270816
+SUMMARY:🍺 Allgäuer Festwoche
+LOCATION:Kempten (Allgäu)
+DESCRIPTION:Messe\, Kultur- und Heimatfest. Quelle: https://www.festwoche.c
+ om/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:seefest-bad-wiessee-20270813@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:🌊 Seefest Bad Wiessee
+LOCATION:Seepromenade\, Bad Wiessee
+DESCRIPTION:Ab 16 Uhr. Verschiebetermin: 14. oder 15.8.2027. Quelle: https:
+ //www.tegernsee.com/veranstaltungen/seefest-in-bad-wiessee
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:rosenheimer-herbstfest-20270828@lokale-events
+DTSTAMP:20261227T221547Z
+LAST-MODIFIED:20261227T221547Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270913
+SUMMARY:🍺 Rosenheimer Herbstfest
+LOCATION:Loretowiese\, Rosenheim
+DESCRIPTION:Volksfest des Wirtschaftlichen Verbands Rosenheim. Quelle: http
+ s://www.wirtschaftlicher-verband.de/herbstfest/termine.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
