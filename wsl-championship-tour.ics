@@ -226,187 +226,177 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-bells-beach-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270405
-SUMMARY:WSL: Rip Curl Pro Bells Beach - Bells Beach
+SUMMARY:WSL: Rip Curl Pro Bells Beach Presented By Bonsoy - Bells Beach
 LOCATION:Bells Beach\, Victoria\, Australien
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 25.03.–04.04.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 25.03.–04.04.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-margaret-river-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270420
-SUMMARY:WSL: Margaret River Pro - Margaret River
+SUMMARY:WSL: Western Australia Margaret River Pro - Margaret River
 LOCATION:Margaret River\, Western Australia\, Australien
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 09.04.–19.04.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 09.04.–19.04.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-gold-coast-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270505
-SUMMARY:WSL: Gold Coast Pro - Snapper Rocks
+SUMMARY:WSL: Bonsoy Gold Coast Pro - Snapper Rocks
 LOCATION:Snapper Rocks\, Gold Coast\, Queensland\, Australien
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 24.04.–04.05.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 24.04.–04.05.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-raglan-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270519
-SUMMARY:WSL: New Zealand Pro - Raglan
+SUMMARY:WSL: Corona Cero New Zealand Pro Presented By Bonsoy - Raglan
 LOCATION:Raglan\, Neuseeland
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 08.05.–18.05.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 08.05.–18.05.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-el-salvador-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270614
 SUMMARY:WSL: Surf City El Salvador Pro - Punta Roca
 LOCATION:Punta Roca\, La Libertad\, El Salvador
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 03.06.–13.06.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 03.06.–13.06.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-saquarema-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270627
-SUMMARY:WSL: Rio Pro - Saquarema
+SUMMARY:WSL: VIVO Rio Pro - Saquarema
 LOCATION:Saquarema\, Rio de Janeiro\, Brasilien
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 18.06.–26.06.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 18.06.–26.06.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-cloudbreak-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270821
 SUMMARY:WSL: Fiji Pro - Cloudbreak
 LOCATION:Cloudbreak\, Fidschi
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 10.08.–20.08.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 10.08.–20.08.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-teahupoo-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270906
-SUMMARY:WSL: Tahiti Pro - Teahupoo
+SUMMARY:WSL: Tahiti Pro Presented By I-SEA - Teahupoo
 LOCATION:Teahupo'o\, Tahiti\, Französisch-Polynesien
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 26.08.–05.09.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 26.08.–05.09.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-sao-sebastiao-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270919
-SUMMARY:WSL: CT São Paulo - São Sebastião
-LOCATION:São Sebastião\, São Paulo\, Brasilien
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 10.09.–18.09.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+SUMMARY:WSL: São Paulo CT - São Sebastião
+LOCATION:Praia de Maresias\, São Sebastião\, São Paulo\, Brasilien
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 10.09.–18.09.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-siargao-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271011
-SUMMARY:WSL: Philippines Pro - Siargao
+SUMMARY:WSL: Philippines Pro Presented By Philippine Sports Commission - Si
+ argao
 LOCATION:Cloud 9\, Siargao\, Philippinen
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 30.09.–10.10.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 30.09.–10.10.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-peniche-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271101
-SUMMARY:WSL: MEO Rip Curl Pro Portugal - Peniche
+SUMMARY:WSL: MEO Rip Curl Pro Supertubos - Peniche
 LOCATION:Supertubos\, Peniche\, Portugal
-DESCRIPTION:WSL Championship Tour 2027. Wartefenster 21.10.–31.10.2027. E
- ventname/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.world
- surfleague.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/
- world-surf-league-announces-2027-championship-tour-schedule
+DESCRIPTION:WSL Championship Tour 2027. Wartefenster 21.10.–31.10.2027. L
+ ivestream: https://www.worldsurfleague.com/watch Quelle: https://www.world
+ surfleague.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -430,18 +420,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wsl-ct-pipeline-2027@kalender
-DTSTAMP:20261220T220000Z
-LAST-MODIFIED:20261220T220000Z
-SEQUENCE:0
+DTSTAMP:20261227T215805Z
+LAST-MODIFIED:20261227T215805Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271221
 SUMMARY:WSL: Lexus Pipe Masters (Saisonfinale) - Pipeline
 LOCATION:Banzai Pipeline\, North Shore\, Oahu\, Hawaii\, USA
 DESCRIPTION:WSL Championship Tour 2027. Wartefenster 08.12.–20.12.2027. F
- inale: hier werden die Weltmeister 2027 gekürt (1\,5-fache Punkte). Event
- name/Sponsor 2027 noch nicht bestätigt. Livestream: https://www.worldsurf
- league.com/watch Quelle: https://www.worldsurfleague.com/posts/564322/worl
- d-surf-league-announces-2027-championship-tour-schedule
+ inale: hier werden die Weltmeister 2027 gekürt (1\,5-fache Punkte). Lives
+ tream: https://www.worldsurfleague.com/watch Quelle: https://www.worldsurf
+ league.com/events/2027/ct?all=1
 URL:https://www.worldsurfleague.com/watch
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
